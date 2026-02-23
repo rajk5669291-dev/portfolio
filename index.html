@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N. Rajkumar — AI & DS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-brand">NR<span class="blink">_</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" data-nav>Home</a></li>
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#skills" data-nav>Skills</a></li>
+      <li><a href="#projects" data-nav>Projects</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">
+        <span class="tag-line"></span>
+        <span id="typedTag"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line-wrap"><span class="line-inner line1">N.</span></span>
+        <span class="line-wrap"><span class="line-inner line2">Rajkumar</span></span>
+      </h1>
+      <p class="hero-sub">Building intelligent systems that make the world more accessible.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="cta-primary">Explore Work</a>
+        <a href="#contact" class="cta-ghost">Say Hello</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <div class="badge-ring"></div>
+      <div class="badge-content">
+        <span>AI</span>
+        <span class="amp">&amp;</span>
+        <span>DS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">// 01</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-text reveal">
+          <p>I'm an <em>AI & Data Science</em> undergraduate building real-world intelligent applications — from gesture recognition systems to hands-free accessibility tools.</p>
+          <p>My work lives at the intersection of computer vision, speech processing, and human-computer interaction. I believe the best technology disappears into the background, empowering people without getting in the way.</p>
+          <p>Currently pursuing my B.Tech with a focus on deploying AI that creates measurable impact.</p>
+        </div>
+        <div class="about-numbers reveal">
+          <div class="num-card" data-count="3" data-suffix="+">
+            <span class="num-val">0</span>
+            <span class="num-label">Projects</span>
+          </div>
+          <div class="num-card" data-count="90" data-suffix="%">
+            <span class="num-val">0</span>
+            <span class="num-label">Model Accuracy</span>
+          </div>
+          <div class="num-card" data-count="1" data-suffix="">
+            <span class="num-val">0</span>
+            <span class="num-label">Internship</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">// 02</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-container reveal">
+        <div class="skill-item" style="--i:0">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-info">
+            <span class="skill-name">Python</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" style="--i:1">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-info">
+            <span class="skill-name">CSS</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" style="--i:2">
+          <div class="skill-icon">📊</div>
+          <div class="skill-info">
+            <span class="skill-name">Microsoft Excel</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" style="--i:3">
+          <div class="skill-icon">👁️</div>
+          <div class="skill-info">
+            <span class="skill-name">Computer Vision</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" style="--i:4">
+          <div class="skill-icon">🤖</div>
+          <div class="skill-info">
+            <span class="skill-name">Machine Learning</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" style="--i:5">
+          <div class="skill-icon">🔊</div>
+          <div class="skill-info">
+            <span class="skill-name">Speech Processing</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="72"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">// 03</span>
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card reveal" style="--delay:0s">
+          <div class="card-top">
+            <span class="card-num">01</span>
+            <div class="card-tags">
+              <span>Python</span>
+              <span>CV</span>
+            </div>
+          </div>
+          <div class="card-icon">🤟</div>
+          <h3>Sign Language Recognition</h3>
+          <p>Real-time AI system that detects and translates sign language gestures using computer vision — bridging communication for the hearing-impaired.</p>
+          <div class="card-footer">
+            <span class="tech-badge">Computer Vision</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal featured" style="--delay:0.1s">
+          <div class="card-top">
+            <span class="card-num">02</span>
+            <div class="card-tags">
+              <span>NLP</span>
+              <span>Audio</span>
+            </div>
+          </div>
+          <div class="card-icon">🎙️</div>
+          <h3>Audio to Text Converter</h3>
+          <p>Speech-to-text engine that accurately transcribes audio input into readable text using deep learning models — robust across different audio environments.</p>
+          <div class="card-footer">
+            <span class="tech-badge">Speech AI</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="--delay:0.2s">
+          <div class="card-top">
+            <span class="card-num">03</span>
+            <div class="card-tags">
+              <span>Python</span>
+              <span>CV</span>
+            </div>
+          </div>
+          <div class="card-icon">👁️</div>
+          <h3>Eye Control Mouse</h3>
+          <p>Hands-free accessibility tool enabling cursor control through eye-tracking with <strong>90% accuracy</strong> — empowering users with mobility challenges.</p>
+          <div class="card-footer">
+            <span class="tech-badge accuracy">90% Accuracy</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & EDUCATION -->
+  <section id="journey" class="section alt">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">// 04</span>
+        <h2>Journey</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-line"></div>
+          <div class="tl-content">
+            <span class="tl-type">Education</span>
+            <h3>B.Tech — Artificial Intelligence & Data Science</h3>
+            <p>Currently pursuing undergraduate studies with a deep focus on intelligent systems, machine learning, and data science applications.</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-type">Experience</span>
+            <h3>Python Development Intern</h3>
+            <p>Completed hands-on Python internship focused on practical programming, automation workflows, and data-driven problem solving in a real-world environment.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="label">// 05</span>
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-wrapper reveal">
+        <p class="contact-intro">Open to internships, collaborations, and AI/DS projects. Let's build something meaningful.</p>
+        <div class="contact-cards">
+          <a href="mailto:rajk5669291@gmail.com" class="contact-card">
+            <div class="cc-icon">✉️</div>
+            <div class="cc-text">
+              <span class="cc-label">Email</span>
+              <span class="cc-value">rajk5669291@gmail.com</span>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+          <a href="https://github.com/rajk5669291-dev/html.git" target="_blank" rel="noopener" class="contact-card">
+            <div class="cc-icon">🐙</div>
+            <div class="cc-text">
+              <span class="cc-label">GitHub</span>
+              <span class="cc-value">rajk5669291-dev</span>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">N. Rajkumar</span>
+      <span class="footer-sep">·</span>
+      <span class="footer-role">AI & DS Student</span>
+      <span class="footer-sep">·</span>
+      <span class="footer-year" id="year"></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
